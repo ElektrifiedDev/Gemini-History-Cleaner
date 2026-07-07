@@ -1,0 +1,47 @@
+/* Align checkboxes beautifully with Gemini's custom sidebar components */
+gem-nav-list-item[data-test-id="conversation"] a {
+  display: flex !important;
+  align-items: center !important;
+  position: relative !important;
+  padding-left: 12px !important;
+}
+
+/* Checkbox specific layout styling */
+.bulk-select-chk {
+  min-width: 16px !important;
+  min-height: 16px !important;
+  margin-right: 8px !important;
+  cursor: pointer !important;
+  z-index: 999 !important;
+}
+
+/* Floating operational panel pinned cleanly above the profile section */
+#bulk-delete-panel {
+  position: fixed;
+  bottom: 130px; /* Elevated slightly to prevent profile overlap */
+  left: 16px;
+  width: 220px;
+  z-index: 99999;
+  background: #1e1f20;
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  border: 1px solid #37393b;
+}
+
+#bulk-delete-panel button {
+  background-color: #ea4335;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 13px;
+  width: 100%;
+  transition: background 0.2s;
+}
+
+#bulk-delete-panel button:hover {
+  background-color: #d93025;
+}

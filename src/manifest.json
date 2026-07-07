@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Multi-Select Utility",
+  "version": "1.0",
+  "description": "Adds checkboxes to bulk-manage items in the interface.",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["https://gemini.google.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
